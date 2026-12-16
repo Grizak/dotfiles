@@ -25,6 +25,12 @@
   pt = push --tags
   d = diff
   a = add
+	change = codereview change
+	gofmt = codereview gofmt
+	mail = codereview mail
+	pending = codereview pending
+	submit = codereview submit
+	sync = codereview sync
 
 [core]
   pager = delta
